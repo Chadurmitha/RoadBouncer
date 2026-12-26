@@ -19,6 +19,7 @@ class Settings(BaseSettings):
 
     database_url: str = ""
     cors_origins: str = ""
+    cors_origin_regex: str = ""
 
     jwt_secret_key: str = ""
     jwt_algorithm: str = "HS256"

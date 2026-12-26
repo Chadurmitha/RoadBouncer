@@ -56,6 +56,23 @@ def test_upload_rejects_invalid_mime_type():
     assert resp.status_code == 400
 
 
+def test_temporary_demo_storage_works_without_cloud_keys(monkeypatch, tmp_path):
+    import asyncio
+    from app.config import Settings, get_settings
+    from app.storage import upload_image_bytes
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("APP_ENV", "production")
+    monkeypatch.setenv("SUPABASE_URL", "")
+    monkeypatch.setenv("CLOUDINARY_CLOUD_NAME", "")
+    get_settings.cache_clear()
+    res = asyncio.run(upload_image_bytes(b"\xff\xd8\xff\xe0demo", "image/jpeg", prefix="raw"))
+    assert res["provider"] == "temporary_ephemeral_demo"
+    assert res["url"].startswith("/demo-uploads/raw/")
+    assert "Temporary demo storage" in res["notice"]
+    get_settings.cache_clear()
+
+
 def test_ai_detector_and_service_on_rdd2022_india_image():
     test_imgs = sorted(
         (

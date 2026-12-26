@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import base64
 import json
 import sys
@@ -33,23 +34,41 @@ SUPPORTED_CLASSES = {
 async def _run_ai_inference(image_bytes: bytes, filename: str, mime_type: str) -> dict[str, Any]:
     settings = get_settings()
     if settings.ai_service_url:
-        async with httpx.AsyncClient(timeout=60.0) as client:
-            try:
-                resp = await client.post(
-                    settings.ai_service_url,
-                    files={"file": (filename or "road.jpg", image_bytes, mime_type)},
-                )
-            except httpx.HTTPError as exc:
-                raise HTTPException(
-                    status_code=503,
-                    detail=f"Remote AI inference service unavailable: {exc}",
-                ) from exc
-        if resp.status_code != 200:
-            raise HTTPException(
-                status_code=502,
-                detail=f"AI inference service returned HTTP {resp.status_code}.",
-            )
-        return resp.json()
+        infer_url = settings.ai_service_url.strip().rstrip("/")
+        if not infer_url.endswith("/infer"):
+            infer_url = f"{infer_url}/infer"
+        last_exc: Exception | None = None
+        async with httpx.AsyncClient(timeout=90.0) as client:
+            for attempt in range(2):
+                try:
+                    resp = await client.post(
+                        infer_url,
+                        files={"file": (filename or "road.jpg", image_bytes, mime_type)},
+                    )
+                except httpx.HTTPError as exc:
+                    last_exc = exc
+                    if attempt == 0:
+                        await asyncio.sleep(2.5)
+                        continue
+                    raise HTTPException(
+                        status_code=503,
+                        detail=f"Remote AI inference service unavailable: {exc}",
+                    ) from exc
+
+                if resp.status_code == 503 and attempt == 0:
+                    await asyncio.sleep(2.5)
+                    continue
+                if resp.status_code != 200:
+                    raise HTTPException(
+                        status_code=502,
+                        detail=f"AI inference service returned HTTP {resp.status_code}.",
+                    )
+                return resp.json()
+
+        raise HTTPException(
+            status_code=503,
+            detail=f"Remote AI inference service unavailable: {last_exc}",
+        )
 
     # Optional in-process fallback ONLY when ai_model exists locally (e.g., dev machine)
     ai_dir = Path(__file__).resolve().parents[3] / "ai_model"
@@ -167,6 +186,8 @@ async def upload_and_detect(
         "requires_human_verification": True,
         "image_url": raw_stored["url"],
         "annotated_image_url": annotated_url,
+        "storage_provider": raw_stored["provider"],
+        "storage_notice": raw_stored.get("notice"),
         "model_name": ai_result.get("model_name"),
         "model_mode": ai_result.get("model_mode"),
         "weights_origin": ai_result.get("weights_origin"),

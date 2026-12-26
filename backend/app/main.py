@@ -34,6 +34,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origin_list() or (["*"] if settings.app_env != "production" else []),
+    allow_origin_regex=settings.cors_origin_regex or None,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -45,8 +46,9 @@ def db_unavailable_handler(_request: Request, exc: DatabaseUnavailableError):
     return JSONResponse(status_code=503, content={"detail": str(exc)})
 
 
+Path("uploads").mkdir(parents=True, exist_ok=True)
+app.mount("/demo-uploads", StaticFiles(directory="uploads"), name="demo-uploads")
 if settings.app_env != "production":
-    Path("uploads").mkdir(parents=True, exist_ok=True)
     app.mount("/dev-uploads", StaticFiles(directory="uploads"), name="dev-uploads")
 
 app.include_router(health.router)

@@ -104,6 +104,8 @@ export interface AIDetectionRecord {
   image_storage_url?: string;
   image_url?: string;
   annotated_image_url?: string | null;
+  storage_provider?: string;
+  storage_notice?: string | null;
   model_name: string;
   model_mode?: string;
   weights_origin?: string;

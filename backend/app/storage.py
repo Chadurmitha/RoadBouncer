@@ -95,18 +95,38 @@ async def upload_image_bytes(
             payload = resp.json()
         return {"url": payload["secure_url"], "sha256": sha256, "provider": "cloudinary"}
 
-    # 3. Local dev storage ONLY when APP_ENV != production
-    if settings.app_env != "production":
-        dev_dir = Path("uploads") / prefix
-        dev_dir.mkdir(parents=True, exist_ok=True)
-        filename = f"{uuid.uuid4().hex}{ext}"
-        (dev_dir / filename).write_bytes(data)
-        return {"url": f"/dev-uploads/{prefix}/{filename}", "sha256": sha256, "provider": "local_dev_only"}
+    # 3. Ephemeral demo / local storage fallback when persistent cloud storage is not configured
+    upload_dir = Path("uploads") / prefix
+    upload_dir.mkdir(parents=True, exist_ok=True)
+    filename = f"{uuid.uuid4().hex}{ext}"
+    (upload_dir / filename).write_bytes(data)
 
-    raise HTTPException(
-        status_code=503,
-        detail=(
-            "Persistent image storage is not configured. Set SUPABASE_URL/SUPABASE_SERVICE_ROLE_KEY "
-            "or CLOUDINARY_* environment variables in production."
-        ),
+    # Keep ephemeral disk usage bounded (keep newest 40 files per prefix)
+    existing_files = sorted(
+        (p for p in upload_dir.iterdir() if p.is_file()),
+        key=lambda p: p.stat().st_mtime,
+        reverse=True,
     )
+    for stale_file in existing_files[40:]:
+        try:
+            stale_file.unlink()
+        except OSError:
+            pass
+
+    if settings.app_env != "production":
+        return {
+            "url": f"/dev-uploads/{prefix}/{filename}",
+            "sha256": sha256,
+            "provider": "local_dev_only",
+        }
+
+    return {
+        "url": f"/demo-uploads/{prefix}/{filename}",
+        "sha256": sha256,
+        "provider": "temporary_ephemeral_demo",
+        "notice": (
+            "Temporary demo storage active: images are kept on ephemeral server disk "
+            "(max 40 per folder) and may clear on restart. Configure Supabase Storage or "
+            "Cloudinary for persistent storage."
+        ),
+    }

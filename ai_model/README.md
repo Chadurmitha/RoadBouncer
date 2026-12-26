@@ -1,3 +1,12 @@
+---
+title: RoadBouncer AI Inference
+emoji: "\U0001F6E3\uFE0F"
+colorFrom: amber
+colorTo: slate
+sdk: docker
+app_port: 7860
+---
+
 # RoadBouncer – AI Road Damage Detection Module (`ai_model/`)
 
 ## Supported Damage Classes

@@ -510,6 +510,9 @@ export function GovernmentModule({
                   className="max-h-48 rounded border border-amber-200 object-contain"
                 />
               )}
+              {latestDetection.storage_notice && (
+                <div className="text-[11px] text-amber-800">{latestDetection.storage_notice}</div>
+              )}
             </div>
           )}
         </div>
