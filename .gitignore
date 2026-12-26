@@ -1,0 +1,65 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.tools/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Large Raw & Processed Datasets (reproducible via scripts/)
+data/raw/road_network/*.osm.pbf
+data/raw/road_network/*.shp.zip
+data/raw/road_network/*.gpkg.zip
+data/raw/rural_roads/*.zip
+data/raw/rural_roads/*.shp
+data/raw/road_damage_images/**/*.jpg
+data/raw/road_damage_images/**/*.jpeg
+data/raw/road_damage_images/**/*.png
+data/raw/road_damage_images/*.zip
+data/processed/ai_training/**/*.jpg
+data/processed/ai_training/**/*.png
+data/processed/ai_training/**/*.txt
+data/processed/ai_training/**/*.cache
+!data/raw/**/README.md
+!data/raw/**/*.json
+!data/raw/**/*.csv
+!data/processed/**/*.json
+!data/processed/**/*.csv
+data/raw/road_network/osm_*.json
+data/processed/road_network/*.geojson
+data/processed/road_network/coimbatore_road_segments.csv
+data/processed/road_network/india_road_segments.csv
+
+# AI Model Weights (host separately or download via script)
+*.pt
+*.onnx
+ai_model/weights/*.pt
+ai_model/weights/*.onnx
+ai_model/runs/
+runs/
+!ai_model/weights/.gitkeep
+!ai_model/weights/model_metadata.json
+
+# Temporary uploads & logs
+backend/uploads/
+backend/.pytest_cache/
+.pytest_cache/
+*.log
+*.backup
+.DS_Store
+Thumbs.db

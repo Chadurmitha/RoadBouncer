@@ -1,0 +1,4 @@
+data_year,publication_year,granularity,state_ut_name,road_category,total_accidents,persons_killed,persons_injured,source_code,source_url,notes
+2022,2023,national,All India,All Roads,461312,168491,443366,morth_road_accidents,https://morth.nic.in/,Published in MoRTH Road Accidents in India 2022 annual report. Aggregate national total only; no accident coordinates.
+2023,2024,national,All India,All Roads,480583,172890,462825,morth_road_accidents,https://morth.nic.in/,Published in MoRTH Road Accidents in India 2023 annual report. Aggregate national total only; no accident coordinates.
+2024,2025,national,All India,All Roads,487707,177175,471441,morth_road_accidents,https://morth.nic.in/,Published in MoRTH Road Accidents in India 2024 annual report. Aggregate national total only; no accident coordinates.

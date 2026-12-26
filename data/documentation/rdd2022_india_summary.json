@@ -1,0 +1,42 @@
+{
+  "source": "https://huggingface.co/datasets/ashmeera/rdd2022-yolo (India subset)",
+  "original_dataset": "RDD2022 (DOI: 10.6084/m9.figshare.21431547)",
+  "licence": "CC BY-SA 4.0",
+  "max_neg_ratio": 0.15,
+  "splits": {
+    "train": {
+      "raw_checked": 1000,
+      "positive_images": 437,
+      "negative_background_images": 77,
+      "total_images": 514,
+      "class_boxes": {
+        "longitudinal_crack": 172,
+        "transverse_crack": 7,
+        "crocodile_crack": 256,
+        "pothole": 522
+      }
+    },
+    "val": {
+      "raw_checked": 400,
+      "positive_images": 158,
+      "negative_background_images": 27,
+      "total_images": 185,
+      "class_boxes": {
+        "longitudinal_crack": 92,
+        "transverse_crack": 5,
+        "crocodile_crack": 108,
+        "pothole": 121
+      }
+    },
+    "test": {
+      "images": 50,
+      "labels": 0
+    }
+  },
+  "class_totals": {
+    "longitudinal_crack": 264,
+    "transverse_crack": 12,
+    "crocodile_crack": 364,
+    "pothole": 643
+  }
+}

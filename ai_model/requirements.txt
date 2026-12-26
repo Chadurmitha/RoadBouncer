@@ -1,0 +1,9 @@
+# RoadBouncer AI Inference Module Dependencies
+# Target runtime: Python 3.10+ (Hugging Face Spaces CPU Basic 16 GB RAM or local GPU/CPU)
+ultralytics>=8.3.0
+opencv-python-headless>=4.10.0.84
+numpy>=1.26.4
+pillow>=10.4.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12

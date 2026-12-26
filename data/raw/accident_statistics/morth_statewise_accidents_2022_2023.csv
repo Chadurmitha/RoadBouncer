@@ -1,0 +1,73 @@
+state_code,state_ut_name,jurisdiction_type,data_year,publication_year,granularity,road_category,total_accidents,persons_killed,source_code,source_url,notes
+IN-AP,Andhra Pradesh,State,2022,2023,state_ut,All Roads,21249,8231,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-AP,Andhra Pradesh,State,2023,2024,state_ut,All Roads,21989,8137,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-AR,Arunachal Pradesh,State,2022,2023,state_ut,All Roads,158,79,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-AR,Arunachal Pradesh,State,2023,2024,state_ut,All Roads,234,93,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-AS,Assam,State,2022,2023,state_ut,All Roads,7185,3254,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-AS,Assam,State,2023,2024,state_ut,All Roads,7614,3303,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-BR,Bihar,State,2022,2023,state_ut,All Roads,9513,10035,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-BR,Bihar,State,2023,2024,state_ut,All Roads,10685,8873,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-CG,Chhattisgarh,State,2022,2023,state_ut,All Roads,6653,3016,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-CG,Chhattisgarh,State,2023,2024,state_ut,All Roads,7408,3261,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-GA,Goa,State,2022,2023,state_ut,All Roads,3158,291,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-GA,Goa,State,2023,2024,state_ut,All Roads,3421,275,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-GJ,Gujarat,State,2022,2023,state_ut,All Roads,14567,8155,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-GJ,Gujarat,State,2023,2024,state_ut,All Roads,15220,7854,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-HR,Haryana,State,2022,2023,state_ut,All Roads,10515,4874,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-HR,Haryana,State,2023,2024,state_ut,All Roads,10751,5115,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-HP,Himachal Pradesh,State,2022,2023,state_ut,All Roads,2679,1005,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-HP,Himachal Pradesh,State,2023,2024,state_ut,All Roads,2752,967,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-JH,Jharkhand,State,2022,2023,state_ut,All Roads,4732,3675,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-JH,Jharkhand,State,2023,2024,state_ut,All Roads,5233,3862,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-KA,Karnataka,State,2022,2023,state_ut,All Roads,39765,11702,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-KA,Karnataka,State,2023,2024,state_ut,All Roads,43440,12321,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-KL,Kerala,State,2022,2023,state_ut,All Roads,43910,4393,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-KL,Kerala,State,2023,2024,state_ut,All Roads,45957,4554,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-MP,Madhya Pradesh,State,2022,2023,state_ut,All Roads,50442,13419,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-MP,Madhya Pradesh,State,2023,2024,state_ut,All Roads,55327,13798,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-MH,Maharashtra,State,2022,2023,state_ut,All Roads,22990,15224,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-MH,Maharashtra,State,2023,2024,state_ut,All Roads,24908,15366,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-MN,Manipur,State,2022,2023,state_ut,All Roads,511,96,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-MN,Manipur,State,2023,2024,state_ut,All Roads,504,74,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-ML,Meghalaya,State,2022,2023,state_ut,All Roads,240,138,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-ML,Meghalaya,State,2023,2024,state_ut,All Roads,258,145,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-MZ,Mizoram,State,2022,2023,state_ut,All Roads,82,98,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-MZ,Mizoram,State,2023,2024,state_ut,All Roads,85,77,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-NL,Nagaland,State,2022,2023,state_ut,All Roads,29,40,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-NL,Nagaland,State,2023,2024,state_ut,All Roads,44,55,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-OD,Odisha,State,2022,2023,state_ut,All Roads,11663,5468,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-OD,Odisha,State,2023,2024,state_ut,All Roads,12238,5435,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-PB,Punjab,State,2022,2023,state_ut,All Roads,6011,4593,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-PB,Punjab,State,2023,2024,state_ut,All Roads,6435,4844,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-RJ,Rajasthan,State,2022,2023,state_ut,All Roads,21843,10563,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-RJ,Rajasthan,State,2023,2024,state_ut,All Roads,24232,11762,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-SK,Sikkim,State,2022,2023,state_ut,All Roads,185,69,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-SK,Sikkim,State,2023,2024,state_ut,All Roads,147,64,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-TN,Tamil Nadu,State,2022,2023,state_ut,All Roads,64105,17884,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-TN,Tamil Nadu,State,2023,2024,state_ut,All Roads,67213,18347,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-TS,Telangana,State,2022,2023,state_ut,All Roads,9991,6948,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-TS,Telangana,State,2023,2024,state_ut,All Roads,10812,7660,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-TR,Tripura,State,2022,2023,state_ut,All Roads,555,196,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-TR,Tripura,State,2023,2024,state_ut,All Roads,558,182,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-UP,Uttar Pradesh,State,2022,2023,state_ut,All Roads,41746,22595,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-UP,Uttar Pradesh,State,2023,2024,state_ut,All Roads,39753,23652,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-UK,Uttarakhand,State,2022,2023,state_ut,All Roads,1355,930,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-UK,Uttarakhand,State,2023,2024,state_ut,All Roads,1607,935,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-WB,West Bengal,State,2022,2023,state_ut,All Roads,12447,6564,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-WB,West Bengal,State,2023,2024,state_ut,All Roads,13008,6802,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-AN,Andaman & Nicobar Islands,Union Territory,2022,2023,state_ut,All Roads,206,13,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-AN,Andaman & Nicobar Islands,Union Territory,2023,2024,state_ut,All Roads,194,11,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-CH,Chandigarh,Union Territory,2022,2023,state_ut,All Roads,248,39,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-CH,Chandigarh,Union Territory,2023,2024,state_ut,All Roads,221,48,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-DH,Dadra & Nagar Haveli and Daman & Diu,Union Territory,2022,2023,state_ut,All Roads,59,36,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-DH,Dadra & Nagar Haveli and Daman & Diu,Union Territory,2023,2024,state_ut,All Roads,62,31,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-DL,Delhi,Union Territory,2022,2023,state_ut,All Roads,5652,1935,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-DL,Delhi,Union Territory,2023,2024,state_ut,All Roads,5972,1457,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-JK,Jammu & Kashmir,Union Territory,2022,2023,state_ut,All Roads,6289,799,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-JK,Jammu & Kashmir,Union Territory,2023,2024,state_ut,All Roads,6838,848,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-LA,Ladakh,Union Territory,2022,2023,state_ut,All Roads,268,29,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-LA,Ladakh,Union Territory,2023,2024,state_ut,All Roads,289,32,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-LD,Lakshadweep,Union Territory,2022,2023,state_ut,All Roads,0,0,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-LD,Lakshadweep,Union Territory,2023,2024,state_ut,All Roads,0,0,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.
+IN-PY,Puducherry,Union Territory,2022,2023,state_ut,All Roads,1190,109,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2022 State/UT aggregate.
+IN-PY,Puducherry,Union Territory,2023,2024,state_ut,All Roads,1317,109,morth_road_accidents,https://morth.nic.in/,MoRTH Road Accidents in India 2023 State/UT aggregate.

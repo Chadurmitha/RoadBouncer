@@ -1,0 +1,107 @@
+[
+  {
+    "id": "in_dl_new_delhi",
+    "state_code": "IN-DL",
+    "state_name": "Delhi",
+    "district_name": "New Delhi",
+    "city_name": "New Delhi",
+    "region_zone": "Northern",
+    "bbox": [
+      28.54,
+      77.16,
+      28.62,
+      77.24
+    ],
+    "dest": "data/raw/road_network/osm_in_dl_new_delhi.json"
+  },
+  {
+    "id": "in_mh_mumbai",
+    "state_code": "IN-MH",
+    "state_name": "Maharashtra",
+    "district_name": "Mumbai Suburban",
+    "city_name": "Mumbai",
+    "region_zone": "Western",
+    "bbox": [
+      19.05,
+      72.82,
+      19.12,
+      72.88
+    ],
+    "dest": "data/raw/road_network/osm_in_mh_mumbai.json"
+  },
+  {
+    "id": "in_ka_bengaluru",
+    "state_code": "IN-KA",
+    "state_name": "Karnataka",
+    "district_name": "Bengaluru Urban",
+    "city_name": "Bengaluru",
+    "region_zone": "Southern",
+    "bbox": [
+      12.91,
+      77.59,
+      12.97,
+      77.66
+    ],
+    "dest": "data/raw/road_network/osm_in_ka_bengaluru.json"
+  },
+  {
+    "id": "in_tn_coimbatore",
+    "state_code": "IN-TN",
+    "state_name": "Tamil Nadu",
+    "district_name": "Coimbatore",
+    "city_name": "Coimbatore",
+    "region_zone": "Southern",
+    "bbox": [
+      10.92,
+      76.92,
+      11.05,
+      77.03
+    ],
+    "dest": "data/raw/road_network/osm_coimbatore_roads.json"
+  },
+  {
+    "id": "in_wb_kolkata",
+    "state_code": "IN-WB",
+    "state_name": "West Bengal",
+    "district_name": "Kolkata",
+    "city_name": "Kolkata",
+    "region_zone": "Eastern",
+    "bbox": [
+      22.51,
+      88.35,
+      22.58,
+      88.42
+    ],
+    "dest": "data/raw/road_network/osm_in_wb_kolkata.json"
+  },
+  {
+    "id": "in_mp_bhopal",
+    "state_code": "IN-MP",
+    "state_name": "Madhya Pradesh",
+    "district_name": "Bhopal",
+    "city_name": "Bhopal",
+    "region_zone": "Central",
+    "bbox": [
+      23.2,
+      77.39,
+      23.26,
+      77.46
+    ],
+    "dest": "data/raw/road_network/osm_in_mp_bhopal.json"
+  },
+  {
+    "id": "in_as_guwahati",
+    "state_code": "IN-AS",
+    "state_name": "Assam",
+    "district_name": "Kamrup Metropolitan",
+    "city_name": "Guwahati",
+    "region_zone": "North-Eastern",
+    "bbox": [
+      26.12,
+      91.74,
+      26.18,
+      91.81
+    ],
+    "dest": "data/raw/road_network/osm_in_as_guwahati.json"
+  }
+]

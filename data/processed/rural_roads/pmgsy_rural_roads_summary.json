@@ -1,0 +1,204 @@
+{
+  "source": "PMGSY GeoSadak (via DataMeet mirror, GODL)",
+  "attribution": "Ministry of Rural Development, Government of India. PMGSY Rural Connectivity Datasets (PRCD).",
+  "archives_validated": 4,
+  "total_rural_road_features": 65610,
+  "archives": [
+    {
+      "file": "Road_DRRP_Haryana.zip",
+      "size_bytes": 5651139,
+      "shp_layer": "Road_DRRP5.shp",
+      "shape_type_name": "POLYLINE",
+      "record_count": 10251,
+      "fields": [
+        "ER_ID",
+        "STATE_ID",
+        "BLOCK_ID",
+        "DISTRICT_I",
+        "DRRP_ROAD_",
+        "RoadCatego",
+        "RoadName",
+        "RoadOwner"
+      ],
+      "sample_records": [
+        {
+          "ER_ID": 202401,
+          "STATE_ID": 13,
+          "BLOCK_ID": 2298,
+          "DISTRICT_I": 281,
+          "DRRP_ROAD_": "ODR54",
+          "RoadCatego": "RR(ODR)",
+          "RoadName": "IGB to Indergarh (MB)",
+          "RoadOwner": "PWD"
+        },
+        {
+          "ER_ID": 202581,
+          "STATE_ID": 13,
+          "BLOCK_ID": 2790,
+          "DISTRICT_I": 281,
+          "DRRP_ROAD_": "ODR41",
+          "RoadCatego": "RR(ODR)",
+          "RoadName": "Uncha Samana to Ganjogarhi",
+          "RoadOwner": "PWD"
+        },
+        {
+          "ER_ID": 1499490,
+          "STATE_ID": 13,
+          "BLOCK_ID": 2230,
+          "DISTRICT_I": 222,
+          "DRRP_ROAD_": "RR(ODR)LR-83",
+          "RoadCatego": "RR(ODR)",
+          "RoadName": "Kaimari To Mikran",
+          "RoadOwner": "OTHERS"
+        }
+      ]
+    },
+    {
+      "file": "Road_DRRP_Ladakh.zip",
+      "size_bytes": 3891857,
+      "shp_layer": "Road_DRRP3.shp",
+      "shape_type_name": "POLYLINE",
+      "record_count": 1015,
+      "fields": [
+        "ER_ID",
+        "STATE_ID",
+        "BLOCK_ID",
+        "DISTRICT_I",
+        "DRRP_ROAD_",
+        "RoadCatego",
+        "RoadName",
+        "RoadOwner"
+      ],
+      "sample_records": [
+        {
+          "ER_ID": 1543362,
+          "STATE_ID": 37,
+          "BLOCK_ID": 7990,
+          "DISTRICT_I": 743,
+          "DRRP_ROAD_": "L027",
+          "RoadCatego": "RR(VR)",
+          "RoadName": "KANOOR TO TOMBIS",
+          "RoadOwner": "J&KRRDA"
+        },
+        {
+          "ER_ID": 1543362,
+          "STATE_ID": 37,
+          "BLOCK_ID": 7990,
+          "DISTRICT_I": 743,
+          "DRRP_ROAD_": "L027",
+          "RoadCatego": "RR(VR)",
+          "RoadName": "KANOOR TO TOMBIS",
+          "RoadOwner": "J&KRRDA"
+        },
+        {
+          "ER_ID": 1544177,
+          "STATE_ID": 37,
+          "BLOCK_ID": 7757,
+          "DISTRICT_I": 742,
+          "DRRP_ROAD_": "L032",
+          "RoadCatego": "RR(VR)",
+          "RoadName": "T04 toPhyang Murubok road",
+          "RoadOwner": "PWD"
+        }
+      ]
+    },
+    {
+      "file": "Road_DRRP_Mizoram.zip",
+      "size_bytes": 4655019,
+      "shp_layer": "Road_DRRP2.shp",
+      "shape_type_name": "POLYLINE",
+      "record_count": 624,
+      "fields": [
+        "ER_ID",
+        "STATE_ID",
+        "BLOCK_ID",
+        "DISTRICT_I",
+        "DRRP_ROAD_",
+        "RoadCatego",
+        "RoadName",
+        "RoadOwner"
+      ],
+      "sample_records": [
+        {
+          "ER_ID": 1808992,
+          "STATE_ID": 24,
+          "BLOCK_ID": 5352,
+          "DISTRICT_I": 477,
+          "DRRP_ROAD_": "RR(VR)5",
+          "RoadCatego": "RR(VR)",
+          "RoadName": "Lungpher-Fungkah",
+          "RoadOwner": "PWD"
+        },
+        {
+          "ER_ID": 1808972,
+          "STATE_ID": 24,
+          "BLOCK_ID": 5149,
+          "DISTRICT_I": 352,
+          "DRRP_ROAD_": "RR(VR)04",
+          "RoadCatego": "RR(VR)",
+          "RoadName": "Lengpui-W.Serzawl-Hortoki",
+          "RoadOwner": "PWD"
+        },
+        {
+          "ER_ID": 1857663,
+          "STATE_ID": 24,
+          "BLOCK_ID": 3448,
+          "DISTRICT_I": 340,
+          "DRRP_ROAD_": "RR(VR)7",
+          "RoadCatego": "RR(VR)",
+          "RoadName": "Tlabung-Chawilung-Khojoisurichhuah",
+          "RoadOwner": "PWD"
+        }
+      ]
+    },
+    {
+      "file": "Road_DRRP_Punjab.zip",
+      "size_bytes": 8364350,
+      "shp_layer": "Road_DRRP4.shp",
+      "shape_type_name": "POLYLINE",
+      "record_count": 53720,
+      "fields": [
+        "ER_ID",
+        "STATE_ID",
+        "BLOCK_ID",
+        "DISTRICT_I",
+        "DRRP_ROAD_",
+        "RoadCatego",
+        "RoadName",
+        "RoadOwner"
+      ],
+      "sample_records": [
+        {
+          "ER_ID": 823031,
+          "STATE_ID": 28,
+          "BLOCK_ID": 1913,
+          "DISTRICT_I": 423,
+          "DRRP_ROAD_": "RR(ODR)T-13",
+          "RoadCatego": "RR(ODR)",
+          "RoadName": "BGS Rd to Ghanour via Chappar Manjoli",
+          "RoadOwner": "PWD"
+        },
+        {
+          "ER_ID": 823031,
+          "STATE_ID": 28,
+          "BLOCK_ID": 1913,
+          "DISTRICT_I": 423,
+          "DRRP_ROAD_": "RR(ODR)T-13",
+          "RoadCatego": "RR(ODR)",
+          "RoadName": "BGS Rd to Ghanour via Chappar Manjoli",
+          "RoadOwner": "PWD"
+        },
+        {
+          "ER_ID": 823031,
+          "STATE_ID": 28,
+          "BLOCK_ID": 1913,
+          "DISTRICT_I": 423,
+          "DRRP_ROAD_": "RR(ODR)T-13",
+          "RoadCatego": "RR(ODR)",
+          "RoadName": "BGS Rd to Ghanour via Chappar Manjoli",
+          "RoadOwner": "PWD"
+        }
+      ]
+    }
+  ]
+}

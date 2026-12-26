@@ -1,0 +1,7 @@
+path: C:\Users\chadu\.gemini\antigravity\scratch\RoadBouncer\data\processed\ai_training\rdd2022_india_yolo
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names: ['longitudinal_crack', 'transverse_crack', 'crocodile_crack', 'pothole']

@@ -1,0 +1,299 @@
+[
+  {
+    "timestamp": "2026-12-26T03:59:19.021Z",
+    "dataset": "Geofabrik India Directory",
+    "action": "DOWNLOAD",
+    "url": "https://download.geofabrik.de/asia/india.html",
+    "dest": "data/raw/road_network/geofabrik_india_index.html",
+    "status": 200,
+    "ok": true,
+    "bytes": 97301,
+    "sha256": "47c7112426a4726b2b2e0217d89197f9cd15009bcb629176c0fde07f8d94ee14"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:20.023Z",
+    "dataset": "Geofabrik India Boundary GeoJSON",
+    "action": "DOWNLOAD",
+    "url": "https://download.geofabrik.de/asia/india/india.geojson",
+    "dest": "data/raw/road_network/india_boundary.geojson",
+    "status": 200,
+    "ok": true,
+    "bytes": 17621,
+    "sha256": "c67c12f09cdb668ebcb2e6883e6a2ac202ae376a2287bc3b2d6e2447bdee7fba"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:20.678Z",
+    "dataset": "Geofabrik All-India PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/india-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 1726060890,
+    "lastModified": "Fri, 25 Dec 2026 23:39:43 GMT",
+    "notes": "Full national OSM extract for India (~1.6 GB)."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:22.494Z",
+    "dataset": "Geofabrik northern-zone PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/northern-zone/northern-zone-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 226157397,
+    "lastModified": "Sat, 26 Dec 2026 00:20:39 GMT",
+    "notes": "Official Geofabrik regional extract for northern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:23.896Z",
+    "dataset": "Geofabrik northern-zone GeoPackage",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/northern-zone/northern-zone-latest-free.gpkg.zip",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 509410018,
+    "lastModified": "Sat, 26 Dec 2026 03:15:58 GMT",
+    "notes": "Official Geofabrik GeoPackage bundle for northern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:25.483Z",
+    "dataset": "Geofabrik southern-zone PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/southern-zone/southern-zone-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 562399901,
+    "lastModified": "Sat, 26 Dec 2026 00:20:51 GMT",
+    "notes": "Official Geofabrik regional extract for southern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:27.465Z",
+    "dataset": "Geofabrik southern-zone GeoPackage",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/southern-zone/southern-zone-latest-free.gpkg.zip",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 1273451022,
+    "lastModified": "Sat, 26 Dec 2026 00:47:37 GMT",
+    "notes": "Official Geofabrik GeoPackage bundle for southern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:29.248Z",
+    "dataset": "Geofabrik eastern-zone PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/eastern-zone/eastern-zone-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 248683856,
+    "lastModified": "Sat, 26 Dec 2026 00:21:00 GMT",
+    "notes": "Official Geofabrik regional extract for eastern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:30.962Z",
+    "dataset": "Geofabrik eastern-zone GeoPackage",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/eastern-zone/eastern-zone-latest-free.gpkg.zip",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 608410226,
+    "lastModified": "Sat, 26 Dec 2026 03:08:22 GMT",
+    "notes": "Official Geofabrik GeoPackage bundle for eastern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:32.726Z",
+    "dataset": "Geofabrik western-zone PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/western-zone/western-zone-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 225963683,
+    "lastModified": "Sat, 26 Dec 2026 00:20:46 GMT",
+    "notes": "Official Geofabrik regional extract for western-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:34.362Z",
+    "dataset": "Geofabrik western-zone GeoPackage",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/western-zone/western-zone-latest-free.gpkg.zip",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 533459519,
+    "lastModified": "Sat, 26 Dec 2026 01:37:10 GMT",
+    "notes": "Official Geofabrik GeoPackage bundle for western-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:35.667Z",
+    "dataset": "Geofabrik central-zone PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/central-zone/central-zone-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 353711263,
+    "lastModified": "Sat, 26 Dec 2026 00:21:00 GMT",
+    "notes": "Official Geofabrik regional extract for central-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:37.490Z",
+    "dataset": "Geofabrik central-zone GeoPackage",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/central-zone/central-zone-latest-free.gpkg.zip",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 914848043,
+    "lastModified": "Sat, 26 Dec 2026 01:07:21 GMT",
+    "notes": "Official Geofabrik GeoPackage bundle for central-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:39.743Z",
+    "dataset": "Geofabrik north-eastern-zone PBF",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/north-eastern-zone/north-eastern-zone-latest.osm.pbf",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 110586373,
+    "lastModified": "Sat, 26 Dec 2026 00:20:48 GMT",
+    "notes": "Official Geofabrik regional extract for north-eastern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:41.182Z",
+    "dataset": "Geofabrik north-eastern-zone GeoPackage",
+    "action": "HEAD_PROBE",
+    "url": "https://download.geofabrik.de/asia/india/north-eastern-zone/north-eastern-zone-latest-free.gpkg.zip",
+    "status": 200,
+    "ok": true,
+    "contentLengthBytes": 298360843,
+    "lastModified": "Sat, 26 Dec 2026 02:34:36 GMT",
+    "notes": "Official Geofabrik GeoPackage bundle for north-eastern-zone."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:44.770Z",
+    "dataset": "OSM Corridor Delhi (New Delhi)",
+    "action": "DOWNLOAD",
+    "url": "https://overpass-api.de/api/interpreter",
+    "dest": "data/raw/road_network/osm_in_dl_new_delhi.json",
+    "status": 200,
+    "ok": true,
+    "bytes": 4556572,
+    "sha256": "7de6acda642d2e03b87a1fade76361c600bb7729fbc580c35a684707247b66a3"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:47.408Z",
+    "dataset": "OSM Corridor Maharashtra (Mumbai)",
+    "action": "DOWNLOAD",
+    "url": "https://overpass-api.de/api/interpreter",
+    "dest": "data/raw/road_network/osm_in_mh_mumbai.json",
+    "status": 200,
+    "ok": true,
+    "bytes": 4243584,
+    "sha256": "fe7585c83aa6a8248c93e3bb9c88d3d739bb91349757199066a8c5387ce3015b"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:51.765Z",
+    "dataset": "OSM Corridor Karnataka (Bengaluru)",
+    "action": "DOWNLOAD",
+    "url": "https://overpass-api.de/api/interpreter",
+    "dest": "data/raw/road_network/osm_in_ka_bengaluru.json",
+    "status": 200,
+    "ok": true,
+    "bytes": 3768707,
+    "sha256": "fd158c07e9a1133d1dc4b10b8bae59a3a4606542c57b2a601ab2b26d686a317e"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:51.766Z",
+    "dataset": "OSM Corridor Tamil Nadu (Coimbatore)",
+    "action": "CACHED",
+    "dest": "data/raw/road_network/osm_coimbatore_roads.json",
+    "ok": true,
+    "bytes": 7855451
+  },
+  {
+    "timestamp": "2026-12-26T03:59:52.923Z",
+    "dataset": "OSM Corridor West Bengal (Kolkata)",
+    "action": "DOWNLOAD",
+    "url": "https://overpass-api.de/api/interpreter",
+    "dest": "data/raw/road_network/osm_in_wb_kolkata.json",
+    "status": 200,
+    "ok": true,
+    "bytes": 4702104,
+    "sha256": "1d6f7bc4baf29d3abe22544c3842a87e720871254b8445e7e5369b9ee459be77"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:54.594Z",
+    "dataset": "OSM Corridor Madhya Pradesh (Bhopal)",
+    "action": "DOWNLOAD",
+    "url": "https://overpass-api.de/api/interpreter",
+    "dest": "data/raw/road_network/osm_in_mp_bhopal.json",
+    "status": 200,
+    "ok": true,
+    "bytes": 2868303,
+    "sha256": "d28e6fd160cf7bbf44e278994ea3ba750031d165898b63563bfe5aa084648cf7"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:55.190Z",
+    "dataset": "OSM Corridor Assam (Guwahati)",
+    "action": "DOWNLOAD",
+    "url": "https://overpass-api.de/api/interpreter",
+    "dest": "data/raw/road_network/osm_in_as_guwahati.json",
+    "status": 200,
+    "ok": true,
+    "bytes": 2644978,
+    "sha256": "1d0e6c388272374c694eef5be238c2d64e0dcba91f37c7df0ba88fd901f2c9d0"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:55.208Z",
+    "dataset": "PMGSY GeoSadak OpenData Portal HTML",
+    "action": "DOWNLOAD",
+    "url": "https://geosadak-pmgsy.nic.in/OpenData",
+    "dest": "data/raw/rural_roads/geosadak_opendata.html",
+    "status": null,
+    "ok": false,
+    "error": "fetch failed"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:55.400Z",
+    "dataset": "RDD2022 sekilab/RoadDamageDetector README",
+    "action": "DOWNLOAD",
+    "url": "https://raw.githubusercontent.com/sekilab/RoadDamageDetector/master/README.md",
+    "dest": "data/raw/road_damage_images/rdd2022_README.md",
+    "status": 200,
+    "ok": true,
+    "bytes": 27782,
+    "sha256": "c4ffb4214dce1e8d02fa2d7a114833f2f0442fe036ced3fd29286b9d4410f901"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:55.787Z",
+    "dataset": "IIT Madras Pothole Dataset Page (Roboflow)",
+    "action": "DOWNLOAD",
+    "url": "https://universe.roboflow.com/indian-institute-of-technology-madras-xamot/pothole-detection-huf2x",
+    "dest": "data/raw/road_damage_images/iit_madras_roboflow_page.html",
+    "status": 403,
+    "ok": false,
+    "error": "HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:55.787Z",
+    "dataset": "IIT Madras Pothole Dataset Archive",
+    "action": "SKIPPED_AUTH_REQUIRED",
+    "url": "https://universe.roboflow.com/indian-institute-of-technology-madras-xamot/pothole-detection-huf2x",
+    "ok": false,
+    "error": "ROBOFLOW_API_KEY not set; Roboflow programmatic export requires API key or manual browser download."
+  },
+  {
+    "timestamp": "2026-12-26T03:59:56.224Z",
+    "dataset": "MoRTH Official Portal",
+    "action": "DOWNLOAD",
+    "url": "https://morth.nic.in/",
+    "dest": "data/raw/accident_statistics/morth_homepage.html",
+    "status": 200,
+    "ok": true,
+    "bytes": 42539,
+    "sha256": "0173a664633a8ef6b7fde7ee08905576c656d2e4ad8e9f2c3510050b5a023af3"
+  },
+  {
+    "timestamp": "2026-12-26T03:59:56.224Z",
+    "dataset": "data.gov.in MoRTH Accident API",
+    "action": "SKIPPED_AUTH_REQUIRED",
+    "url": "https://api.data.gov.in/",
+    "ok": false,
+    "error": "DATA_GOV_API_KEY not set; programmatic API access on data.gov.in requires a registered API key."
+  }
+]
